@@ -1,3 +1,14 @@
 <resources>
     <string name="app_name">AS</string>
+    <string name="catalog_title">Catálogo de produtos</string>
+    <string name="loading_products">Carregando produtos</string>
+    <string name="retry">Tentar novamente</string>
+    <string name="empty_products">Nenhum produto encontrado.</string>
+    <string name="product_details_title">Detalhes do produto</string>
+    <string name="back">Voltar</string>
+    <string name="rating_format">★ %1$s</string>
+    <string name="product_brand">Marca</string>
+    <string name="product_category">Categoria</string>
+    <string name="product_description">Descrição</string>
+    <string name="product_not_found">Produto não encontrado.</string>
 </resources>
